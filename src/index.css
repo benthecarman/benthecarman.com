@@ -1,5 +1,6 @@
 html {
   text-rendering: optimizeLegibility;
+  color-scheme: dark;
 }
 
 body {
@@ -8,11 +9,11 @@ body {
 }
 
 ::selection {
-  background: var(--accent);
-  color: var(--bg);
+  background: #fafafa;
+  color: #09090b;
 }
 
-:focus-visible {
-  outline: 2px solid var(--accent);
+a:focus-visible {
+  outline: 2px solid #fafafa;
   outline-offset: 3px;
 }
